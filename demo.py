@@ -167,14 +167,105 @@
 #     seat_number += 1
 # print("all seats are booked")
 
+# n=int(input("enter the number terms: "))
+# t1 = 0
+# t2 = 1
+# for i in range(n):
+#  print(t1)
+#  t3 = t1 + t2 
+#  t1 = t2
+#  t2 = t3
+    
+
+# #list
+# a=[1,2,3,4,5]
+# b=["apple,orange,banana"]
+# e=[1,7,3,9,5]
+# #list indexing
+# print(a[1])
+# print(b[0])
+# #list slicing
+# print(a[1:4])
+# #list concatenation
+# c=a+b
+# print(c)
+# #repearing list
+# d=a*3
+# print(d)
+# #list length
+# print(len(a))
+# #list membership
+# print(3 in a)
+# print("grape in b")
+# #list method
+# a.reverse()
+# print(a)
+# b=a.copy()
+# print(a)
+# a.append(6)
+# print(a)
+# a.insert(0,0)
+# print(a)
+# a.remove(3)
+# print(a)
+# a.extend(e)
+# print(a)
+# a.pop(1)
+# print(a)
+# a.clear()
+# print(a)
+# e.index(5)
+# print(a)
+# a.sort()
+# print(a)
+# print(e.index(3))
+# print(e.count(3))
+# #list comprehension
+# print(a==e)
+# print(a>e)
+# squares=[x**2 for x in a]
+# print(squares)
 
 
+#lambda function
+# num=(1,2,3,4,5)
+# def fun(x):
+#     return x*2
+# result=list(map(fun,num))
+# print(result)
+# f=list(filter(lambda x: x%2==0,num))
+# print(f)
 
+# reduce
+# from functools import reduce
+# num=[1,2,3,4,5,6,7,8,9,10]
+# # result=reduce(lambda x,y: x+y,num)
+# # print(result)
+# e=list(filter(lambda x: x%2==0,num))
+# print("e =",e)
+# sum=reduce(lambda x,y: x+y,e)
+# print(sum)
+# o=list(filter(lambda x: x%2==1,num))
+# print("0 =",0)
+# sum=reduce(lambda x,y: x+y,o)
+# print(sum)
 
+# #palindrome
+# a=input("enter a string: ")
+# if a==a[::-1]:
+#      print("the string is a palindrome.")
+# else:
+#     print("the string is not a palindrome.")
 
-
-
-
+#without slicing
+# word=input("enter a word")
+# rev=" "
+# for ch in word:
+#     rev=ch+rev
+#     if word==rev:
+#         print("palindrome")
+#     else:
+#         print("not a palaindrome")
 
 
 
