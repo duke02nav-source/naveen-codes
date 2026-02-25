@@ -167,3 +167,81 @@
 # for c in array:
 #     f=(c*9/5)+32
 #     print(f"{c} degrees Celsius is equal to {f} degrees Fahrenheit.")
+
+#BANK ACCOUNT
+# class BankAccount:
+#     def __init__(self, name, pin, balance=0):
+#         self.name = name
+#         self.__pin = pin
+#         self.__balance = balance
+
+#     def deposit(self, amt):
+#         self.__balance += amt
+#         print("Deposited!")
+
+#     def withdraw(self, amt, pin):
+#         if pin != self.__pin:
+#             print("Invalid PIN!")
+#         elif amt > self.__balance:
+#             print("Insufficient Balance!")
+#         else:
+#             self.__balance -= amt
+#             print("Withdrawn!")
+
+#     def balance(self, pin):
+#         if pin == self.__pin:
+#             print("Balance:", self.__balance)
+#         else:
+#             print("Wrong PIN!")
+
+
+# Create Account
+# name = input("Name: ")
+# pin = input("Set PIN: ")
+# acc = BankAccount(name, pin)
+
+# while True:
+#     print("\n1.Deposit  2.Withdraw  3.Balance  4.Exit")
+#     ch = input("Choose: ")
+
+#     if ch == "1,Deposit":
+#         acc.deposit(float(input("Amount: ")))
+#     elif ch == "2,Withdraw":
+#         acc.withdraw(float(input("Amount: ")), input("PIN: "))
+#     elif ch == "3,Balance":
+#         acc.balance(input("PIN: "))
+#     elif ch == "4,Exit":
+#         break
+    
+# POLYMORPHISM
+
+# print(len("hello"))              
+# print(len([1,2,3,4,5]))          
+
+# print(5 + 3)                   
+# print("5" + "3")               
+
+# def add(a, b):
+#     return a + b
+
+# print(add(5, 3))                
+# print(add("5", "3"))            
+
+# class animal:
+#     def speak(self):
+#         return "Animal speaks"
+# class dog(animal):
+#     def speak(self):
+#         return "Woof!"
+# class cat(animal):
+#     def speak(self):
+#         return "Meow!"
+# animals = [dog(), cat()]
+# for a in animals:
+#     print(a.speak())
+    
+    
+    
+    
+
+#abstaction
